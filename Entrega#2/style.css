@@ -1,0 +1,86 @@
+body {
+  background-image: url("https://www.notebookcheck.org/fileadmin/Notebooks/News/_nc3/netflixteaser.png") 
+}
+
+h1, h2, h3, p {
+  color: rgb(255, 253, 253);
+  font-size: 20px;
+  }
+
+  h1{
+    font-size: 50px;
+    font-family: sans-serif;
+    }
+
+body {
+  color: rgb(252, 250, 250);
+}
+div{
+  margin: 10px;
+  padding: 10px;
+}
+.Peliculas, .Series{
+  background-color: rgba(109, 103, 103, 0.75);
+  display: flex;
+}
+a{
+  color: rgb(0, 0, 0);
+}
+ .container div{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+ }
+  
+.start-input{
+  width: 450px;
+  height: 50px;
+  padding: 10px;
+  border: 1px solid green;
+  border-radius: 4px;
+  background-color: rgba(red, green, blue, alpha);
+  outline: 0;
+  color: white;
+  padding-top: 20px;
+  font-size: 16px;
+}
+.start-input: ::placeholder{
+color: #fff;
+
+}
+button{ background-color: rgb(204, 6, 6);
+  color: white;
+  padding: 10px;
+  margin: 10px;
+  width: 200px;
+  height: 50px;
+  border: 0;
+  font-size: 18px;
+  border-radius: 4px;
+  margin-left: 10px;
+  cursor: pointer center;
+}
+li{
+  background-color: #000000;
+  margin: 50px;
+  padding: 10px;
+  color: rgb(255, 255, 255);
+}
+header{ 
+  display: flex;
+  justify-content: flex-end;
+}
+
+.start-input, button{
+  justify-content: flex-start;
+}
+
+   
+
+
+
+
+
+
+ 
+
